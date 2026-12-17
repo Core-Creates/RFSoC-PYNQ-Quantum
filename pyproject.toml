@@ -10,7 +10,7 @@ readme = "README.md"
 license = {text = "BSD-3-Clause"}
 requires-python = ">=3.10"
 authors = [
-    {name = "The AI Cowboys", email = "projects@theaicowboys.com"},
+    {name = "Core-Creates"},
 ]
 keywords = ["quantum", "rfsoc", "pynq", "qick", "qubic", "fpga"]
 classifiers = [
@@ -36,9 +36,9 @@ dev = ["pytest>=7.0", "pytest-cov", "pytest-asyncio", "ruff", "mypy"]
 all = ["pynq-quantum[pynq,qick,qubic,accl,qiskit,cirq]"]
 
 [project.urls]
-Homepage = "https://github.com/The-AI-Cowboys-Projects/RFSoC-PYNQ-Quantum"
-Repository = "https://github.com/The-AI-Cowboys-Projects/RFSoC-PYNQ-Quantum"
-Issues = "https://github.com/The-AI-Cowboys-Projects/RFSoC-PYNQ-Quantum/issues"
+Homepage = "https://github.com/Core-Creates/RFSoC-PYNQ-Quantum"
+Repository = "https://github.com/Core-Creates/RFSoC-PYNQ-Quantum"
+Issues = "https://github.com/Core-Creates/RFSoC-PYNQ-Quantum/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]

@@ -121,7 +121,7 @@ print(result.get_counts())
 ## Development
 
 ```bash
-git clone https://github.com/The-AI-Cowboys-Projects/RFSoC-PYNQ-Quantum.git
+git clone https://github.com/Core-Creates/RFSoC-PYNQ-Quantum.git
 cd RFSoC-PYNQ-Quantum
 pip install -e ".[dev]"
 
